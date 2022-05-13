@@ -6,3 +6,5 @@
 ```
 pacman -S qemu-full
 ```
+
+# Setting up a virtual machine
