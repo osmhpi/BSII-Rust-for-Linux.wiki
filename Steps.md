@@ -67,5 +67,5 @@ pacman -S qemu-full
 
 * Install git
   ```bash
-  xbps-install git
+  xbps-install -S git
   ```
