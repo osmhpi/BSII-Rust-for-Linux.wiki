@@ -38,7 +38,14 @@ pacman -S qemu-full
 * Install (ignore `sed` error)
 * Reboot
 * Pick "Boot first HD found by BIOS"
-* From now on, you can run the VM without the live ISO
+
+# Booting without live ISO
+
+* You can shutdown using
+  ```bash
+  poweroff
+  ```
+* Run the VM without the live ISO
   ```bash
   qemu-system-x86_64 -m 1024 -hda void.img
   ```
