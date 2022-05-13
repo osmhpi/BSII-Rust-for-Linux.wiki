@@ -14,29 +14,36 @@ pacman -S qemu-full
 # Setting up a virtual machine
 
 * Create the virtual disk image
-
   ```bash
   qemu-img create -f qcow2 void.img 10G
   ```
+
 * Download the image from [https://voidlinux.org/download/]() (base live glibc)
+
 * Run the VM
   ```bash
   qemu-system-x86_64 -m 1024 -hda void.img -cdrom void-live-x86_64-20210930.iso -boot d
   ```
   * Depending on output, you might need to use a VNC viewer
+
 * Default credentials are username: `root`, password: `voidlinux`
+
 * Run the Void Linux installer (on the default US keymap, the `-` is the key to the right of the `0`)
   ```bash
   void-installer
   ```
+
 * Configuration
   * Keyboard: `de-latin1`
   * RootPassword: `root`
   * Partition (using `cfdisk`): `dos` (MBR), 7.5G primary Linux, 2.5G Free space
   * BootLoader: /dev/sda
   * Filesystems: 7.5G ext4, `/`
+
 * Install (ignore `sed` error)
+
 * Reboot
+
 * Pick "Boot first HD found by BIOS"
 
 # Booting without live ISO
@@ -45,6 +52,7 @@ pacman -S qemu-full
   ```bash
   poweroff
   ```
+
 * Run the VM without the live ISO
   ```bash
   qemu-system-x86_64 -m 1024 -hda void.img
@@ -54,5 +62,10 @@ pacman -S qemu-full
 
 * Update the system
   ```bash
-  xbsp-install -Su
+  xbps-install -Su
+  ```
+
+* Install git
+  ```bash
+  xbps-install git
   ```
