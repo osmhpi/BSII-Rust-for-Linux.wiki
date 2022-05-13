@@ -36,4 +36,4 @@ qemu-img create -f qcow2 void.img 3G
   * Filesystems: 1.5G ext4, `/`, 1.5G: none
   * RootPassword: `root`
 * Install (ignore sed error)
-* Reboot and pick "Boot first HD"
+* Reboot and pick "Boot first HD found by BIOS"
