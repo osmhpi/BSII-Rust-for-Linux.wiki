@@ -32,10 +32,10 @@ pacman -S qemu-full
   void-installer
   ```
 * Configuration
-  * Keyboard layout: `de-latin1`
-  * Partitions: dos (MBR), 7.5G Linux, 2.5G Free space
+  * Keyboard: `de-latin1`
+  * RootPassword: `root`
+  * Partition (using `cfdisk`): `dos` (MBR), 7.5G primary Linux, 2.5G Free space
   * BootLoader: /dev/sda
   * Filesystems: 7.5G ext4, `/`
-  * RootPassword: `root`
 * Install (ignore sed error)
 * Reboot and pick "Boot first HD found by BIOS"
