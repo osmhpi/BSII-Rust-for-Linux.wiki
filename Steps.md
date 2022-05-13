@@ -29,3 +29,8 @@ qemu-img create -f qcow2 void.img 3G
   ```bash
   loadkeys de-latin1
   ```
+* Run the Void Linux installer
+  
+  ```bash
+  void-installer
+  ```
