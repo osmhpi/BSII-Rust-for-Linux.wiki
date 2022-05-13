@@ -36,3 +36,4 @@ qemu-img create -f qcow2 void.img 3G
   ```
 * Configuration
   * Partitions: gpt, 200M EFI, 1G Linux Filesystem, 1.8G Linux root
+  * Filesystems: 200M: FAT32, `/boot/efi`, 1G: none, 1.8G: ext4, `/`
