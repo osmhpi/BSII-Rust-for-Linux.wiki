@@ -25,7 +25,7 @@ pacman -S qemu-full
   qemu-system-x86_64 -m 1024 -hda void.img -cdrom void-live-x86_64-20210930.iso -boot d
   ```
   * You depending on output, you might need to use a VNC viewer
-* Default credentials are `root:voidlinux`
+* Default credentials are username: `root`, password: `voidlinux`
 * Run the Void Linux installer
   
   ```bash
