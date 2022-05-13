@@ -24,3 +24,8 @@ qemu-img create -f qcow2 void.img 3G
   ```
   * You depending on output, you might need to use a VNC viewer
 * Default credentials are `root:voidlinux`
+* Set your keyboard layout (example: German keyboard)
+
+  ```bash
+  loadkeys de-latin1
+  ```
