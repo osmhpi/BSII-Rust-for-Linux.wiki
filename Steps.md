@@ -13,4 +13,8 @@ pacman -S qemu-full
 
 # Setting up a virtual machine
 
-## Download the image from [https://voidlinux.org/download/]() (base live glibc )
+* Create the virtual disk image
+```bash
+qemu-img create -f qcow2 void.img 3G
+```
+* Download the image from [https://voidlinux.org/download/]() (base live glibc)
