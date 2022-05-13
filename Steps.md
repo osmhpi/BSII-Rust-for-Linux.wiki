@@ -49,3 +49,10 @@ pacman -S qemu-full
   ```bash
   qemu-system-x86_64 -m 1024 -hda void.img
   ```
+
+# Installing necessary components
+
+* Upgrade the system
+  ```bash
+  xbsp-install -Su
+  ```
