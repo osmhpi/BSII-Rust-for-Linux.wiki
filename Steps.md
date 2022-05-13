@@ -7,7 +7,7 @@ apt install qemu
 ```
 
 ## Arch Linux
-```
+```bash
 pacman -S qemu-full
 ```
 
@@ -26,7 +26,6 @@ pacman -S qemu-full
   * Depending on output, you might need to use a VNC viewer
 * Default credentials are username: `root`, password: `voidlinux`
 * Run the Void Linux installer (the `-` key is the key to the right of the `0`)
-  
   ```bash
   void-installer
   ```
@@ -36,5 +35,6 @@ pacman -S qemu-full
   * Partition (using `cfdisk`): `dos` (MBR), 7.5G primary Linux, 2.5G Free space
   * BootLoader: /dev/sda
   * Filesystems: 7.5G ext4, `/`
-* Install (ignore sed error)
-* Reboot and pick "Boot first HD found by BIOS"
+* Install (ignore `sed` error)
+* Reboot
+* Pick "Boot first HD found by BIOS"
