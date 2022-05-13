@@ -26,7 +26,7 @@ pacman -S qemu-full
   ```
   * You depending on output, you might need to use a VNC viewer
 * Default credentials are username: `root`, password: `voidlinux`
-* Run the Void Linux installer
+* Run the Void Linux installer (the `-` key is the key to the right of the `0`)
   
   ```bash
   void-installer
