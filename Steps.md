@@ -20,11 +20,10 @@ pacman -S qemu-full
   ```
 * Download the image from [https://voidlinux.org/download/]() (base live glibc)
 * run the VM
-
   ```bash
   qemu-system-x86_64 -m 1024 -hda void.img -cdrom void-live-x86_64-20210930.iso -boot d
   ```
-  * You depending on output, you might need to use a VNC viewer
+  * Depending on output, you might need to use a VNC viewer
 * Default credentials are username: `root`, password: `voidlinux`
 * Run the Void Linux installer (the `-` key is the key to the right of the `0`)
   
