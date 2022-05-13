@@ -15,7 +15,7 @@ pacman -S qemu-full
 
 * Create the virtual disk image
 ```bash
-qemu-img create -f qcow2 void.img 3G
+qemu-img create -f qcow2 void.img 10G
 ```
 * Download the image from [https://voidlinux.org/download/]() (base live glibc)
 * run the VM
@@ -31,9 +31,9 @@ qemu-img create -f qcow2 void.img 3G
   ```
 * Configuration
   * Keyboard layout: `de-latin1`
-  * Partitions: dos (MBR), 1.5G Linux, 1.5G Linux
+  * Partitions: dos (MBR), 7.5G Linux, 2.5G Free space
   * BootLoader: /dev/sda
-  * Filesystems: 1.5G ext4, `/`, 1.5G: none
+  * Filesystems: 7.5G ext4, `/`
   * RootPassword: `root`
 * Install (ignore sed error)
 * Reboot and pick "Boot first HD found by BIOS"
