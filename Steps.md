@@ -31,6 +31,7 @@ qemu-img create -f qcow2 void.img 3G
   ```
 * Configuration
   * Keyboard layout: `de-latin1`
-  * Partitions: gpt, 200M EFI, 1G Linux Filesystem, 1.8G Linux root
-  * Filesystems: 200M: FAT32, `/boot/efi`, 1G: none, 1.8G: ext4, `/`
+  * Partitions: dos (MBR), 1.5G Linux, 1.5G Linux
+  * BootLoader: /dev/sda
+  * Filesystems: 1.5G ext4, `/`, 1.5G: none
   * RootPassword: `root`
