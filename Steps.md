@@ -52,7 +52,7 @@ pacman -S qemu-full
 
 # Installing necessary components
 
-* Upgrade the system
+* Update the system
   ```bash
   xbsp-install -Su
   ```
