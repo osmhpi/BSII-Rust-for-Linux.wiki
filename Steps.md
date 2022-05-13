@@ -34,3 +34,5 @@ qemu-img create -f qcow2 void.img 3G
   ```bash
   void-installer
   ```
+* Configuration
+  * Partitions: gpt, 200M EFI, 1G Linux Filesystem, 1.8G Linux root
