@@ -72,4 +72,10 @@ pacman -S qemu-full
 
 ## Compiling the kernel
 
+* Install `lld` (LLVM Linker)
+  * Arch Linux
+    ```bash
+    pacman -S lld
+    ```
+
 * Follow the [quickstart](../blob/rust/Documentation/rust/quick-start.rst)
