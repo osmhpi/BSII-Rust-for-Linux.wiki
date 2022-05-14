@@ -69,3 +69,7 @@ pacman -S qemu-full
   ```bash
   xbps-install -S git
   ```
+
+## Compiling the kernel
+
+* Follow the [quickstart](Documentation/rust/quick-start.rst)
