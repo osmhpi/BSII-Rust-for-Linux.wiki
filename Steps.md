@@ -80,5 +80,19 @@ pacman -S qemu-full
 
 * Follow the [quickstart](../blob/rust/Documentation/rust/quick-start.rst)
 
-* run `make LLVM=1 menuconfig`
-* `/` RUST -> ensure "Depends on:" is met
+* Configure the kernel
+  ```bash
+  make LLVM=1 menuconfig
+  ```
+  * `/` RUST -> ensure "Depends on:" is met
+
+* Build the kernel
+  ```bash
+  make LLVM=1
+  ```
+
+# Running the VM with the new kernel
+
+```bash
+qemu-system-x86_64 -m 1024 -hda void.img -append "root=/dev/sda1" -kernel ../Rust-for-Linux/arch/x86/boot/bzImage
+```
