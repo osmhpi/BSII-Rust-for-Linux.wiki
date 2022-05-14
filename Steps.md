@@ -72,4 +72,4 @@ pacman -S qemu-full
 
 ## Compiling the kernel
 
-* Follow the [quickstart](Documentation/rust/quick-start.rst)
+* Follow the [quickstart](../blob/rust/Documentation/rust/quick-start.rst)
