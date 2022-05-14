@@ -80,5 +80,5 @@ pacman -S qemu-full
 
 * Follow the [quickstart](../blob/rust/Documentation/rust/quick-start.rst)
 
-* run `make -LLVM=1 menuconfig`
+* run `make LLVM=1 menuconfig`
 * `/` RUST -> ensure "Depends on:" is met
