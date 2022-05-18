@@ -102,6 +102,8 @@ sudo apt install libncurses5
   make LLVM=1 menuconfig
   ```
   * `/` RUST -> ensure "Depends on:" is met
+    * Disable `Enable loadable module support -> Module versioning support`
+    * Disable `Kernel hacking -> Compile-time checks and compiler options -> Generate BTF typeinfo`
 
 * Build the kernel
   ```bash
