@@ -3,7 +3,7 @@
 ## Ubuntu
 
 ```bash
-apt install qemu
+apt install qemu qemu-system
 ```
 
 ## Arch Linux
