@@ -72,16 +72,14 @@ pacman -S qemu-full
 
 ## Compiling the kernel
 
-* Install `lld` (LLVM Linker)
+* Install the necessary dependencies
   * Arch Linux
     ```bash
     pacman -S lld
     ```
-
-* Install `clang`
   * Ubuntu
     ```bash
-    apt install clang
+    apt install clang flex bison lld
     ```
 
 * Follow the [quickstart](../blob/rust/Documentation/rust/quick-start.rst)
