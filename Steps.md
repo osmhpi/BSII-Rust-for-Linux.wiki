@@ -79,8 +79,10 @@ pacman -S qemu-full
     ```
   * Ubuntu
     ```bash
-    apt install clang flex bison lld
+    apt install flex bison lld
     ```
+    * [Build clang from source](https://clang.llvm.org/get_started.html) (apt comes with version 10, which is too old)
+      
 
 * Follow the [quickstart](../blob/rust/Documentation/rust/quick-start.rst)
 
