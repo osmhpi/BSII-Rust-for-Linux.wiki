@@ -78,6 +78,12 @@ pacman -S qemu-full
     pacman -S lld
     ```
 
+* Install `clang`
+  * Ubuntu
+    ```bash
+    apt install clang
+    ```
+
 * Follow the [quickstart](../blob/rust/Documentation/rust/quick-start.rst)
 
 * Configure the kernel
