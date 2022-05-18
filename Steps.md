@@ -83,16 +83,16 @@ pacman -S qemu-full
     ```
     * Download [clang](https://github.com/llvm/llvm-project/releases/download/llvmorg-13.0.1/clang+llvm-13.0.1-x86_64-linux-gnu-ubuntu-18.04.tar.xz)
     * Extract & switch to archive
-```bash
-tar -xf clang+llvm-13.0.1-x86_64-linux-gnu-ubuntu-18.04.tar.xz && cd clang+llvm-13.0.1-x86_64-linux-gnu-ubuntu-18.04
-```
+    ```bash
+    tar -xf clang+llvm-13.0.1-x86_64-linux-gnu-ubuntu-18.04.tar.xz && cd clang+llvm-13.0.1-x86_64-linux-gnu-ubuntu-18.04
+    ```
     * Copy files
-```bash
-sudo cp -r bin/* /usr/bin/
-sudo cp -r include/* /usr/include/
-sudo cp -r share/* /usr/bin/share/
-sudo apt install libncurses5
-```
+    ```bash
+    sudo cp -r bin/* /usr/bin/
+    sudo cp -r include/* /usr/include/
+    sudo cp -r share/* /usr/bin/share/
+    sudo apt install libncurses5
+    ```
 
 
 * Follow the [quickstart](../blob/rust/Documentation/rust/quick-start.rst)
