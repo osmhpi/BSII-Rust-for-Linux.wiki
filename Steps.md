@@ -113,5 +113,24 @@ pacman -S qemu-full
 # Running the VM with the new kernel
 
 ```bash
-qemu-system-x86_64 -m 1024 -hda void.img -append "root=/dev/sda1" -kernel ../Rust-for-Linux/arch/x86/boot/bzImage
+qemu-system-x86_64\
+    -m 1024\
+    -hda void.img\
+    -append "root=/dev/sda1"\
+    -kernel ../Rust-for-Linux/arch/x86/boot/bzImage\
+    -nic user,hostfwd=tcp::2222-:22
 ```
+
+# Installing and mounting bs2ramfs
+
+1. (Copy modules over) (TODO: make sure this actually works)
+    * Allow SSH for root: set `PermitRootLogin yes` in `/etc/ssh/sshd_conf`
+    * Build modules: `mkdir ../modules && make INSTALL_MOD_PATH=../modules modules_install`
+    * remove symlinks: `rm ../modules/{source, build}`
+2. Create mount point and mount
+    ```bash
+    mkdir /mnt/bs2
+    ```
+    ```bash
+    mount -t bs2ramfs_name -o size=10m bs2ramfs /mnt/bs2
+    ```
