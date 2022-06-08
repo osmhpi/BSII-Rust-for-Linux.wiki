@@ -25,6 +25,7 @@ pacman -S qemu-full
   qemu-system-x86_64 -m 1024 -hda void.img -cdrom void-live-x86_64-20210930.iso -boot d
   ```
   * Depending on output, you might need to use a VNC viewer
+  * Hint: when the display works without VNC, you can release the mouse grab with <kbd>Ctrl+Alt+G</kbd>
 
 * Default credentials are username: `root`, password: `voidlinux`
 
@@ -63,11 +64,6 @@ pacman -S qemu-full
 * Update the system
   ```bash
   xbps-install -Su
-  ```
-
-* Install git
-  ```bash
-  xbps-install -S git
   ```
 
 ## Compiling the kernel
@@ -123,14 +119,8 @@ qemu-system-x86_64\
 
 # Installing and mounting bs2ramfs
 
-1. (Copy modules over) (TODO: make sure this actually works)
-    * Allow SSH for root: set `PermitRootLogin yes` in `/etc/ssh/sshd_conf`
-    * Build modules: `mkdir ../modules && make INSTALL_MOD_PATH=../modules modules_install`
-    * remove symlinks: `rm ../modules/{source, build}`
-2. Create mount point and mount
-    ```bash
-    mkdir /mnt/bs2
-    ```
-    ```bash
-    mount -t bs2ramfs_name -o size=10m bs2ramfs /mnt/bs2
-    ```
+* Create mount point and mount
+  ```bash
+  mkdir /mnt/bs2
+  mount -t bs2ramfs_name -o size=10m bs2ramfs /mnt/bs2
+  ```
