@@ -25,7 +25,7 @@ pacman -S qemu-full
   qemu-system-x86_64 -m 1024 -hda void.img -cdrom void-live-x86_64-20210930.iso -boot d
   ```
   * Depending on output, you might need to use a VNC viewer
-  * Hint: when the display works without VNC, you can release the mouse grab with <kbd>Ctrl+Alt+G</kbd>
+  * Hint: when the display works without VNC, you can release the mouse grab with <kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>G</kbd>
 
 * Default credentials are username: `root`, password: `voidlinux`
 
