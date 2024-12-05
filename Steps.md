@@ -18,7 +18,7 @@ pacman -S qemu-full
   qemu-img create -f qcow2 void.img 10G
   ```
 
-* Download the image from [https://voidlinux.org/download/]() (base live glibc)
+* Download the image from [https://voidlinux.org/download/](https://voidlinux.org/download/) (base live glibc)
 
 * Run the VM
   ```bash
